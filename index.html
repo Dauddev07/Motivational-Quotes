@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motivational Quotes App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-layout">
+      <main class="app-shell">
+        <div class="background-glow glow-one"></div>
+        <div class="background-glow glow-two"></div>
+
+        <section class="quote-panel">
+          <p class="eyebrow">Daily Momentum</p>
+          <h1>Fuel your next move with a better quote experience.</h1>
+          <p class="intro">
+            Tap through fresh motivation, filter by mood, save favorites, and
+            copy the lines that hit hardest.
+          </p>
+
+          <div class="filter-row" id="filter-row">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Discipline">
+              Discipline
+            </button>
+            <button class="filter-btn" data-category="Growth">Growth</button>
+            <button class="filter-btn" data-category="Courage">Courage</button>
+            <button class="filter-btn" data-category="Success">Success</button>
+            <button class="filter-btn" data-category="Resilience">
+              Resilience
+            </button>
+          </div>
+
+          <article class="quote-card">
+            <div class="quote-top">
+              <span class="quote-tag" id="quote-category">Mindset</span>
+              <span class="quote-counter" id="quote-counter">Quote 1</span>
+            </div>
+
+            <blockquote id="quote">
+              Click "New Quote" and let the momentum start.
+            </blockquote>
+            <p class="quote-author" id="quote-author">Unknown</p>
+
+            <div class="action-row">
+              <button id="new-quote-btn" class="primary-btn">New Quote</button>
+              <button id="copy-quote-btn" class="ghost-btn">Copy</button>
+              <button id="favorite-btn" class="ghost-btn">Save Favorite</button>
+            </div>
+          </article>
+
+          <div class="status-row">
+            <p id="status-message">Choose a category or explore them all.</p>
+            <div class="mini-stats">
+              <span id="favorites-count">0 favorites</span>
+              <span id="current-filter">All quotes</span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" role="contentinfo">
+        <p>Copyright © Daud.dev All Rights Reserved</p>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
