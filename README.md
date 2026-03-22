@@ -26,7 +26,7 @@ A simple motivational quotes web app built with HTML, CSS, and JavaScript.
 
 You can also use a live server extension in VS Code for a better development experience.
 ## Deployment
-Live at:
+Live at:https://dauddev07.github.io/Motivational-Quotes/
 
 ## Interactions
 
